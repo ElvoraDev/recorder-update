@@ -1,0 +1,10 @@
+{
+  "version": "Dev1.0.0",
+  "title": "Elvora Screen Recorder Dev1.0.0",
+  "asset_name": "elvorarecorder.exe",
+  "download_url": "https://raw.githubusercontent.com/elvoradev/recorder-update/main/elvorarecorder.exe",
+  "release_page_url": "https://github.com/elvoradev/recorder-update",
+  "sha256": "DCCEF3DB3D2A04B0EA491AE679AD3A171BE86FDEFF125019338A12ADACD47E65",
+  "verify_sha256": false,
+  "release_notes": "Elvora Screen Recorder Dev1.0.0 — Initial Dev release with H.264 MP4 Media Foundation recording, 1.0x real-time frame timestamps, Elvora glassy UI, live preview, audio mixer, and Supabase Activation Key login."
+}
