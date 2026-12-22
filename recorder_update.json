@@ -1,0 +1,11 @@
+﻿{
+  "version": "Dev1.0.1",
+  "title": "Elvora Screen Recorder Dev1.0.1",
+  "asset_name": "elvorarecorder.exe",
+  "download_url": "https://raw.githubusercontent.com/elvoradev/recorder-update/main/elvorarecorder.exe",
+  "release_page_url": "https://github.com/elvoradev/recorder-update",
+  "sha256": "82977C728EB952A2FC59C7A1584E1049AD7922AF8EC6D466B232D6C0ED659ECE",
+  "verify_sha256": false,
+  "release_notes": "Elvora Screen Recorder Dev1.0.1 — Added recorder.png app icon, updated loading screen to Elvora Screen Recorder, added Dev build bug notice, and connected Send Feedback directly to Supabase."
+}
+
